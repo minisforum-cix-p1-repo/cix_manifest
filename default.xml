@@ -1,0 +1,31 @@
+<manifest>
+  <remote name="origin" fetch="https://github.com/minisforum-cix-p1-repo" />
+  <default remote="origin" sync-j="4" sync-c="true" sync-tags="false" />
+
+  <project path="ext_debs" name="ext_debs" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="bsp/uefi/acpica" name="cix_private__acpica" groups="cix" revision="a0fb5/5cf6e/tag_R2024_12_12">
+    <linkfile src="." dest="bsp/uefi_release/tools/acpica" />
+  </project>
+  <project path="bsp/uefi_release/edk2" name="cix_opensource__release__edk2" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_mp_dev" />
+  <project path="bsp/uefi_release/edk2-non-osi" name="cix_opensource__release__edk2-non-osi" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_mp_dev" />
+  <project path="bsp/uefi_release/edk2-platforms" name="cix_opensource__release__edk2-platforms" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_mp_dev" />
+  <project path="build-scripts" name="linux_repo__cix_build_scripts" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/chromium/chromium-cix" name="cix_opensource__chromium-cix" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/cix_unit_test" name="cix_opensource__cix_unit_test" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/gpu/gpu_kernel" name="cix_opensource__gpu_kernel" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/gstreamer" name="freedesktop_repo__gstreamer__gstreamer" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/npu/npu_driver" name="cix_opensource__npu_driver" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/os" name="linux_repo__cix_os_src" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/vpu/vpu_driver" name="cix_opensource__vpu_driver" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_proprietary" name="cix_proprietary__cix_proprietary" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="debian12" name="linux_repo__cix_debian12" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="linux" name="cix_opensource__linux" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="tools/cix_binary" name="tools__cix_binary" groups="cix" revision="a0fb5/5cf6e/cix_master" />
+  <project path="tools/gcc/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" name="cix_opensource__toolchain__gcc" groups="cix" revision="a0fb5/5cf6e/arm-gnu-toolchain-12.3.rel1-x86_64-aarch64-none-linux-gnu" />
+  <project path="tools/gcc/gcc" name="cix_opensource__toolchain__gcc" groups="cix" revision="a0fb5/5cf6e/ubuntu-9.4.0" />
+  <project path="tools/gcc/gcc-arm-10.2-2020.11-x86_64-aarch64-none-elf" name="cix_opensource__toolchain__gcc" groups="cix" revision="a0fb5/5cf6e/arm-10.2-2020.11-x86_64-aarch64-none-elf">
+    <linkfile src="." dest="bsp/uefi_release/tools/gcc/gcc-arm-10.2-2020.11-x86_64-aarch64-none-elf" />
+  </project>
+  <project path="tools/gcc/gcc-arm-none-eabi-10.3-2021.10-x86_64-linux" name="cix_opensource__toolchain__gcc" groups="cix" revision="a0fb5/5cf6e/arm-none-eabi-10.3-2021.10-x86_64-linux" />
+
+</manifest>
