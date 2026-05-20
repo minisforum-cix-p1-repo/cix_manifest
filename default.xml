@@ -14,7 +14,7 @@
   <project path="component/cix_opensource/cix_unit_test" name="cix_opensource__cix_unit_test" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
   <project path="component/cix_opensource/gpu/gpu_kernel" name="cix_opensource__gpu_kernel" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
   <project path="component/cix_opensource/gstreamer" name="freedesktop_repo__gstreamer__gstreamer" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
-  <project path="component/cix_opensource/npu/npu_driver" name="cix_opensource__npu_driver" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
+  <project path="component/cix_opensource/npu/npu_driver" name="cix_opensource__npu_driver" groups="cix" revision="a0fb5/5cf6e/cix_x2_r2p0_mg_ai_nas_dev" />
   <project path="component/cix_opensource/os" name="linux_repo__cix_os_src" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
   <project path="component/cix_opensource/vpu/vpu_driver" name="cix_opensource__vpu_driver" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
   <project path="component/cix_proprietary" name="cix_proprietary__cix_proprietary" groups="cix" revision="a0fb5/5cf6e/cix_p1_mg_dev" />
